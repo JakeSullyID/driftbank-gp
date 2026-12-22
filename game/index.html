@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRIFTBANK GP — slipstream-bank kart racing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏎️%3C/text%3E%3C/svg%3E">
+<style>
+  html,body{margin:0;padding:0;background:#0b1026;height:100%;overflow:hidden}
+  #wrap{display:flex;align-items:center;justify-content:center;height:100vh;background:radial-gradient(1200px 600px at 50% 30%,#1b2a5e,#0b1026)}
+  canvas{width:min(100vw,177.78vh);height:auto;aspect-ratio:16/9;display:block;box-shadow:0 24px 80px rgba(0,0,0,.6);border-radius:10px;background:#87c5e8}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="DRIFTBANK GP kart racer"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
